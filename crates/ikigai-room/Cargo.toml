@@ -1,0 +1,15 @@
+[package]
+name = "ikigai-room"
+description = "An explorable room over a knowledge graph: facets, layouts, perspectives, walk-throughs and overlays under urn:room:."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+keywords = ["ikigai", "roc", "knowledge-graph", "visualization", "rdf"]
+categories = ["wasm"]
+# A scaffold: nothing is published until the names are built and tested.
+publish = false
+
+[dependencies]
